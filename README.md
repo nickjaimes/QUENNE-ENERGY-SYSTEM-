@@ -163,3 +163,12 @@ This project is licensed under the MIT License – see the LICENSE file for deta
 ---
 
 Harvest the motion around you. Power the intelligent future. ⚡
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `WHITEPAPER`
+2. `TECHNICAL SPECIFICATIONS`
+3. `TECHNICAL ARCHITECTURE AND IMPLEMENTATION`
+4. `MEDIA.md`
